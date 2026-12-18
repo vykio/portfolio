@@ -66,21 +66,63 @@ h1, h2, h3 { font-weight: 500; letter-spacing: -0.03em; text-wrap: balance; }
 .split .side p { margin-top: 18px; color: var(--ink-2); max-width: 36ch; }
 .side .link { margin-top: 24px; }
 
-/* ——— Projets ——— */
-.projects { display: grid; }
-.project { border-top: 1px solid var(--line); padding-block: clamp(28px, 4vw, 48px); display: grid; gap: 16px; }
-.project:first-child { border-top: 0; padding-top: 0; }
-.project:last-child { border-bottom: 1px solid var(--line); }
-.project h3 { font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.025em; line-height: 1.1; }
-.project h3 a { text-decoration: none; }
-.project .what { font-size: 15px; font-weight: 500; color: var(--amber-ink); }
-.project p { color: var(--ink-2); max-width: 60ch; }
-.project .link { justify-self: start; margin-top: 6px; }
-.shots { display: grid; gap: 16px; margin-top: 8px; }
-@media (min-width: 640px) { .shots { grid-template-columns: 1fr 1fr; } }
-.shots figure { display: grid; gap: 8px; }
-.shots img { display: block; width: 100%; }
-.shots figcaption { font-size: 14px; color: var(--ink-2); }
+/* ——— Index des produits, dans le hero ——— */
+.index { list-style: none; margin: 0; padding: 0; display: grid; max-width: 760px; }
+@media (min-width: 640px) { .index { grid-template-columns: 1fr 1fr; column-gap: 36px; } }
+.index li { border-top: 1px solid var(--line-2); }
+.index a { display: grid; gap: 2px; padding: 14px 0 16px; text-decoration: none; }
+.index strong { font-weight: 500; font-size: 19px; letter-spacing: -0.015em; }
+.index strong::after { content: ' ↓'; color: var(--amber); font-weight: 400; }
+.index span { color: var(--ink-2); font-size: 15px; }
+
+/* ——— Projets : un cas par produit, texte et visuel sur un aplat aux couleurs du produit ——— */
+.head { display: grid; gap: 18px; }
+@media (min-width: 860px) { .head { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 64px; align-items: end; } }
+.head p { color: var(--ink-2); max-width: 46ch; }
+.case { border-top: 1px solid var(--line); padding-top: clamp(28px, 4vw, 48px); margin-top: clamp(20px, 3vw, 40px);
+  display: grid; gap: clamp(28px, 4vw, 40px); scroll-margin-top: 24px; }
+.case-text { display: grid; gap: 16px; align-content: start; }
+.case h3 { font-size: clamp(34px, 4.4vw, 56px); letter-spacing: -0.035em; line-height: 1; }
+.case h3 a { text-decoration: none; }
+.what { font-size: 15px; font-weight: 500; color: var(--amber-ink); }
+.case .pitch { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.38; color: var(--ink); max-width: 34ch; letter-spacing: -0.01em; }
+.case p { color: var(--ink-2); max-width: 58ch; }
+.case .link { justify-self: start; margin-top: 8px; }
+.facts { margin: 4px 0 0; display: grid; max-width: 58ch; }
+.facts div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); }
+.facts div:last-child { border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--ink-2); font-size: 15px; padding-top: 1px; }
+.facts dd { margin: 0; font-size: 16px; }
+@media (min-width: 1000px) {
+  .case { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr); gap: 64px; align-items: start; }
+  .case:nth-of-type(even) { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr); }
+  .case:nth-of-type(even) .case-text { order: 2; }
+  .plate { align-self: stretch; min-height: 540px; }
+  .case-text { position: sticky; top: 32px; }
+}
+
+/* Écran étroit : le visuel d'abord, puis le texte. */
+@media (max-width: 999px) { .plate { order: -1; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); } }
+
+/* Aplat : la couleur de fond du site de chaque produit. */
+.plate { position: relative; overflow: hidden; display: grid; place-items: center;
+  padding: clamp(16px, 3vw, 40px); }
+.plate img { display: block; }
+/* L'image garde une marge transparente autour du tableau de bord : on la rogne à gauche et à droite. */
+.plate-ressentio { background: #F4F1EA; padding: clamp(12px, 3vw, 32px) 0; }
+.plate-ressentio img { width: 106%; max-width: none; margin-inline: -3%; }
+.plate-chromalie { background: #F1F1EE; grid-template-columns: 1.15fr 1fr; gap: clamp(8px, 2vw, 24px); align-items: center; }
+.plate-chromalie .c-portrait { width: 100%; }
+.plate-chromalie .c-dossier { width: 100%; max-height: clamp(300px, 46vw, 560px); object-fit: cover; object-position: 50% 0;
+  -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+.plate-akwito { background: #E9ECF7; grid-template-columns: 1fr; padding-bottom: clamp(56px, 12vw, 150px); }
+.plate-akwito img { border-radius: 8px; box-shadow: 0 1px 2px rgba(18, 20, 23, .08), 0 12px 32px rgba(32, 44, 110, .14); }
+.plate-akwito .a-app { width: 92%; justify-self: start; }
+.plate-akwito .a-preuve { position: absolute; width: 62%; right: clamp(16px, 3vw, 40px); bottom: clamp(16px, 3vw, 40px); }
+
+/* ——— Alvatech ——— */
+.lede { color: var(--ink) !important; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.38; letter-spacing: -0.01em; }
+.tools .link { justify-self: start; margin-top: 14px; }
 
 /* ——— Parcours ——— */
 .cv { list-style: none; margin: 0; padding: 0; }
@@ -119,7 +161,7 @@ footer.end a:focus-visible { outline-color: var(--amber-light); }
 
 /* ——— Survol, uniquement avec une souris ——— */
 @media (hover: hover) and (pointer: fine) {
-  .top nav a:hover, .project h3 a:hover, .list a:hover strong, .intro p a:hover { color: var(--amber-ink); }
+  .top nav a:hover, .case h3 a:hover, .list a:hover strong, .index a:hover strong, .intro p a:hover { color: var(--amber-ink); }
   .link:hover { color: var(--amber-ink); border-color: var(--amber-ink); }
   footer.end .link:hover { color: var(--amber-light); border-color: var(--amber-light); }
 }

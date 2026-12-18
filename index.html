@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Alexandre Vasseur, ingénieur web à Lille</title>
-<meta name="description" content="Ingénieur web senior chez sweeek à Lille. En dehors, je développe Alvatech, conseil et outils pour les PME, et akwito, la preuve de TVA intracommunautaire horodatée.">
+<meta name="description" content="Ingénieur web senior chez sweeek à Lille. À côté, je conçois et fais tourner Ressentio, l'analyse de la voix du client, Chromalie, la colorimétrie sur photo, akwito et Alvatech.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFFFFF">
@@ -13,15 +13,15 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://alexandre-vasseur.com/">
 <meta property="og:title" content="Alexandre Vasseur, ingénieur web à Lille">
-<meta property="og:description" content="Ingénieur web senior chez sweeek. En dehors, je développe Alvatech et akwito.">
-<meta property="og:image" content="https://alexandre-vasseur.com/img/og.png">
+<meta property="og:description" content="Ingénieur web senior chez sweeek. À côté, je conçois Ressentio, Chromalie, akwito et Alvatech.">
+<meta property="og:image" content="https://alexandre-vasseur.com/img/og-2612.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Alexandre Vasseur. Je construis des outils qui règlent de vrais problèmes.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Alexandre Vasseur, ingénieur web à Lille">
-<meta name="twitter:description" content="Ingénieur web senior chez sweeek. En dehors, je développe Alvatech et akwito.">
-<meta name="twitter:image" content="https://alexandre-vasseur.com/img/og.png">
+<meta name="twitter:description" content="Ingénieur web senior chez sweeek. À côté, je conçois Ressentio, Chromalie, akwito et Alvatech.">
+<meta name="twitter:image" content="https://alexandre-vasseur.com/img/og-2612.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -41,12 +41,39 @@
       "worksFor": {"@type": "Organization", "name": "sweeek", "url": "https://sweeek.fr"},
       "alumniOf": {"@type": "CollegeOrUniversity", "name": "EILCO, École d'Ingénieurs du Littoral Côte d'Opale"},
       "address": {"@type": "PostalAddress", "addressLocality": "Lille", "addressRegion": "Hauts-de-France", "addressCountry": "FR"},
-      "knowsAbout": ["PHP", "Symfony", "Go", "React", "PostgreSQL", "Kubernetes", "Automatisation", "Conseil informatique"],
+      "knowsAbout": ["PHP", "Symfony", "Go", "TypeScript", "React", "PostgreSQL", "Kubernetes", "Automatisation", "Conseil informatique"],
       "sameAs": [
         "https://www.linkedin.com/in/alexandrevasseur0",
         "https://github.com/vykio",
         "https://alvatech.fr/pourquoi-alvatech"
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Ressentio",
+      "url": "https://ressentio.com/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Analyse de la voix du client pour les réseaux d'établissements et l'e-commerce.",
+      "author": {"@id": "https://alexandre-vasseur.com/#person"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Chromalie",
+      "url": "https://chromalie.com/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Web",
+      "description": "Analyse colorimétrique en 12 saisons à partir d'une photo.",
+      "author": {"@id": "https://alexandre-vasseur.com/#person"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "akwito",
+      "url": "https://akwito.eu/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Preuve horodatée de la validité des numéros de TVA intracommunautaire.",
+      "author": {"@id": "https://alexandre-vasseur.com/#person"}
     },
     {
       "@type": "WebSite",
@@ -81,55 +108,97 @@
     <h1>Je construis des outils qui règlent de vrais problèmes.</h1>
     <div class="intro">
       <img src="img/avatar.webp" alt="" width="480" height="360">
-      <p>Ingénieur web senior chez <a href="https://sweeek.fr">sweeek</a> à Lille, j'ai toujours quelques projets en dehors. Deux sont en production : <a href="https://alvatech.fr">Alvatech, conseil et développement pour les PME à Lille</a>, et <a href="https://akwito.eu">akwito</a>.</p>
+      <p>Ingénieur web senior chez <a href="https://sweeek.fr">sweeek</a> à Lille. À côté, je conçois et je fais tourner mes propres logiciels, seul, de la première maquette à la production.</p>
     </div>
-    <div class="links">
-      <a class="link" href="#projets">Voir mes projets</a>
-      <a class="link" href="https://www.linkedin.com/in/alexandrevasseur0">LinkedIn</a>
-    </div>
+    <ul class="index" aria-label="Mes produits en ligne">
+      <li><a href="#ressentio"><strong>Ressentio</strong><span>La voix du client, lue et mesurée</span></a></li>
+      <li><a href="#chromalie"><strong>Chromalie</strong><span>Ses couleurs, mesurées sur une photo</span></a></li>
+      <li><a href="#akwito"><strong>akwito</strong><span>La preuve de TVA intracommunautaire</span></a></li>
+      <li><a href="#alvatech"><strong>Alvatech</strong><span>Conseil et développement pour les PME</span></a></li>
+    </ul>
   </div>
 </header>
 
 <main>
   <section class="section" id="projets">
+    <div class="wrap">
+      <div class="head">
+        <h2>Projets</h2>
+        <p>Trois logiciels que j'ai conçus, codés et que j'héberge moi-même, de l'idée à la production.</p>
+      </div>
+
+      <article class="case" id="ressentio">
+        <div class="case-text">
+          <span class="what">Logiciel pour les entreprises</span>
+          <h3><a href="https://ressentio.com">Ressentio</a></h3>
+          <p class="pitch">Un réseau de magasins reçoit des milliers d'avis, d'enquêtes et de tickets. Personne ne les lit tous.</p>
+          <p>Ressentio les lit un par un. Chaque verbatim est découpé en passages, rangés dans le plan de code de l'entreprise avec leur sentiment. L'outil mesure ce que chaque thème retire à la note moyenne, prévient le matin quand un sujet décroche, et quand une action est testée dans quelques établissements, il la compare au reste du réseau pour dire si elle a marché.</p>
+          <dl class="facts">
+            <div><dt>Pour qui</dt><dd>Réseaux d'établissements et boutiques en ligne</dd></div>
+            <div><dt>Sources</dt><dd>Trustpilot, Zendesk, Typeform et sept autres, fichiers CSV et Excel, API</dd></div>
+            <div><dt>Technique</dt><dd>Symfony, PostgreSQL, modèle de langage pour le classement, exports PDF, Kubernetes</dd></div>
+          </dl>
+          <a class="link" href="https://ressentio.com">Analyse de la voix du client : ressentio.com</a>
+        </div>
+        <figure class="plate plate-ressentio">
+          <img src="img/ressentio-tableau-800.webp" srcset="img/ressentio-tableau-800.webp 800w, img/ressentio-tableau-1600.webp 1600w" sizes="(min-width: 1000px) 720px, 106vw" alt="Tableau de bord Ressentio d'une enseigne : 12 847 verbatims, note 4,1 sur 5, un irritant en hausse sur Livraison › Délai et l'effet d'une action, de 38 % à 21 % de verbatims négatifs" width="1600" height="870" loading="lazy" decoding="async">
+        </figure>
+      </article>
+
+      <article class="case" id="chromalie">
+        <div class="case-text">
+          <span class="what">Application grand public</span>
+          <h3><a href="https://chromalie.com/fr/">Chromalie</a></h3>
+          <p class="pitch">Connaître sa saison de couleurs demande d'habitude un rendez-vous chez une conseillère en image. Chromalie la trouve sur une photo.</p>
+          <p>La caméra vérifie le cadrage et la lumière, puis le navigateur mesure la peau, les cheveux et les yeux. La photo ne quitte pas le téléphone : seules les teintes mesurées partent au serveur, qui établit la saison parmi les douze et conduit le test du drapé. La saison est gratuite ; le dossier, avec la palette, le maquillage et les tenues, est payant.</p>
+          <dl class="facts">
+            <div><dt>Pour qui</dt><dd>Toute personne qui veut savoir quelles couleurs acheter</dd></div>
+            <div><dt>Langues</dt><dd>Français et anglais, boutiques par pays</dd></div>
+            <div><dt>Technique</dt><dd>TypeScript, vision par ordinateur dans le navigateur, Node.js, SQLite, paiement en ligne</dd></div>
+          </dl>
+          <a class="link" href="https://chromalie.com/fr/">Analyse colorimétrique sur photo : chromalie.com</a>
+        </div>
+        <figure class="plate plate-chromalie">
+          <img class="c-portrait" src="img/chromalie-portrait-480.webp" srcset="img/chromalie-portrait-480.webp 480w, img/chromalie-portrait-960.webp 960w" sizes="(min-width: 1000px) 400px, 56vw" alt="Portrait mesuré par Chromalie : yeux, peau et cheveux relevés avec leur code couleur, devant l'éventail des teintes" width="960" height="1040" loading="lazy" decoding="async">
+          <img class="c-dossier" src="img/chromalie-dossier-640.webp" srcset="img/chromalie-dossier-640.webp 640w, img/chromalie-dossier-1280.webp 1280w" sizes="(min-width: 1000px) 320px, 44vw" alt="Extrait du dossier Automne doux : six couleurs phares et une palette de 29 couleurs" width="1280" height="2068" loading="lazy" decoding="async">
+        </figure>
+      </article>
+
+      <article class="case" id="akwito">
+        <div class="case-text">
+          <span class="what">Logiciel pour les entreprises et les cabinets comptables</span>
+          <h3><a href="https://akwito.eu">akwito</a></h3>
+          <p class="pitch">Une facture sans TVA à un client européen ne tient que si son numéro était valide ce jour-là. VIES répond, puis oublie.</p>
+          <p>akwito interroge VIES, recoupe l'identité avec GLEIF et l'Annuaire des Entreprises, et scelle chaque vérification dans une attestation PDF horodatée que n'importe qui peut contrôler sans compte. Lots CSV, surveillance planifiée, espace pour les cabinets comptables.</p>
+          <dl class="facts">
+            <div><dt>Pour qui</dt><dd>Entreprises qui vendent en Europe, cabinets comptables</dd></div>
+            <div><dt>Technique</dt><dd>Go, PostgreSQL, API et serveur MCP, Kubernetes</dd></div>
+          </dl>
+          <a class="link" href="https://akwito.eu">Preuve de TVA intracommunautaire : akwito.eu</a>
+        </div>
+        <figure class="plate plate-akwito">
+          <img class="a-app" src="img/akwito-app-740.webp" srcset="img/akwito-app-740.webp 740w, img/akwito-app-1480.webp 1480w" sizes="(min-width: 1000px) 560px, 80vw" alt="Tableau de bord akwito : vérifications récentes et éléments à traiter" width="1480" height="925" loading="lazy" decoding="async">
+          <img class="a-preuve" src="img/akwito-preuve-740.webp" srcset="img/akwito-preuve-740.webp 740w, img/akwito-preuve-1480.webp 1480w" sizes="(min-width: 1000px) 400px, 60vw" alt="Page publique de preuve d'une attestation akwito" width="1480" height="925" loading="lazy" decoding="async">
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="alvatech">
     <div class="wrap split">
       <div class="side">
-        <h2>Projets</h2>
-        <p>Des choses que j'ai construites de bout en bout, de l'idée à la production, et qui tournent aujourd'hui.</p>
+        <h2>Alvatech</h2>
+        <p>Mon activité de conseil, à côté de mon poste.</p>
       </div>
-      <div class="projects">
-
-        <article class="project">
-          <span class="what">Conseil et développement pour les PME</span>
-          <h3><a href="https://alvatech.fr">Alvatech</a></h3>
-          <p>Mon activité à côté de mon poste : sites web, applications internes, automatisations, conseil informatique et IA pour les PME et TPE. Une seule personne, de l'appel à la mise en production, et des outils que vous pouvez reprendre sans moi.</p>
-          <a class="link" href="https://alvatech.fr">Sites web, applications et conseil informatique pour PME : alvatech.fr</a>
-        </article>
-
-        <article class="project">
-          <span class="what">Logiciel en ligne</span>
-          <h3><a href="https://akwito.eu">akwito</a></h3>
-          <p>En B2B intracommunautaire, une facture sans TVA ne tient que si le numéro du client était valide le jour de la facture. VIES répond, puis oublie. Le contrôle fiscal arrive des années plus tard.</p>
-          <p>akwito interroge VIES, recoupe l'identité avec GLEIF et l'Annuaire des Entreprises, et scelle chaque vérification dans une attestation PDF horodatée que n'importe qui peut contrôler sans compte. Lots CSV, surveillance planifiée, espace pour les cabinets comptables, API et serveur MCP. Écrit en Go, hébergé sur Kubernetes.</p>
-          <div class="shots">
-            <figure><img src="img/akwito-app-740.webp" srcset="img/akwito-app-740.webp 740w, img/akwito-app-1480.webp 1480w" sizes="(min-width: 860px) 36vw, calc(100vw - 40px)" alt="Tableau de bord akwito : vérifications récentes et éléments à traiter" width="1480" height="925" loading="lazy" decoding="async"><figcaption>Le tableau de bord : les vérifications et ce qui demande une action.</figcaption></figure>
-            <figure><img src="img/akwito-preuve-740.webp" srcset="img/akwito-preuve-740.webp 740w, img/akwito-preuve-1480.webp 1480w" sizes="(min-width: 860px) 36vw, calc(100vw - 40px)" alt="Page publique de preuve d'une attestation akwito" width="1480" height="925" loading="lazy" decoding="async"><figcaption>La preuve publique : n'importe qui peut contrôler une attestation.</figcaption></figure>
-          </div>
-          <a class="link" href="https://akwito.eu">Découvrir akwito.eu</a>
-        </article>
-
-        <article class="project">
-          <span class="what">Pour le plaisir</span>
-          <h3><a href="https://devinelemot.fr">devinelemot</a></h3>
-          <p>Un mot à deviner chaque jour, guidé par la proximité sémantique entre vos propositions et la réponse.</p>
-          <a class="link" href="https://devinelemot.fr">Jouer sur devinelemot.fr</a>
-        </article>
-
+      <div class="tools">
+        <p class="lede">Sites web, applications internes, automatisations, conseil informatique et IA pour les PME et TPE de la région lilloise.</p>
+        <p>Une seule personne, du premier appel à la mise en production, et des outils que vous pouvez reprendre sans moi.</p>
+        <a class="link" href="https://alvatech.fr">Sites web, applications et conseil informatique pour PME : alvatech.fr</a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="parcours">
+<section class="section" id="parcours">
     <div class="wrap">
       <h2>Parcours</h2>
       <ol class="cv">
@@ -167,7 +236,7 @@
       <div class="side"><h2>Ce avec quoi je travaille</h2></div>
       <div class="tools">
         <p><strong>Côté serveur,</strong> PHP avec Symfony et Go pour l'essentiel, Node.js et Python quand ils conviennent mieux.</p>
-        <p><strong>Côté navigateur,</strong> React et Next.js, Vue et Svelte selon les projets.</p>
+        <p><strong>Côté navigateur,</strong> TypeScript, React et Next.js, Vue et Svelte selon les projets.</p>
         <p><strong>Données et infrastructure,</strong> PostgreSQL et MySQL, Docker, Kubernetes avec Helm, Proxmox à la maison.</p>
       </div>
     </div>
@@ -176,10 +245,11 @@
   <section class="section" id="archive">
     <div class="wrap split">
       <div class="side">
-        <h2>Archive</h2>
-        <p>Petits outils publiés sur GitHub, et quelques projets d'école.</p>
+        <h2>Aussi</h2>
+        <p>Un jeu en ligne, de petits outils publiés sur GitHub et quelques projets d'école.</p>
       </div>
       <ul class="list">
+        <li><a href="https://devinelemot.fr"><strong>devinelemot</strong><span>Un mot à deviner chaque jour, guidé par la proximité sémantique entre vos propositions et la réponse.</span></a></li>
         <li><a href="https://github.com/vykio/node-amazonify"><strong>node-amazonify</strong><span>Paquet npm qui ajoute ou remplace l'identifiant partenaire dans les liens Amazon. TypeScript.</span></a></li>
         <li><a href="https://github.com/vykio/wistt"><strong>wistt</strong><span>Capture la sortie du terminal et la copie dans le presse-papier. Go.</span></a></li>
         <li><a href="https://github.com/vykio/albert-base64"><strong>albert-base64</strong><span>Encodeur et décodeur base64 pour le lanceur Albert. Python.</span></a></li>
